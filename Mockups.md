@@ -1,5 +1,3 @@
-## Mockups
-
 1. All Lists
 
     ![All lists mockup](https://github.com/a-mabe/todo-tada/blob/master/docs/images/all-lists.png?raw=true)
