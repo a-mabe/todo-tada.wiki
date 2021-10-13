@@ -9,6 +9,7 @@ List<TodoItem> itemsDone
 String listType
 String creationDate
 String lastUpdated
+int ID
 ```
 
 TodoItem
