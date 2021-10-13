@@ -7,3 +7,5 @@
     - [Mockups](https://github.com/a-mabe/todo-tada/wiki/Mockups)
 - [Tools](https://github.com/a-mabe/todo-tada/wiki/Tools-and-Technologies)
 - [Implementation](https://github.com/a-mabe/todo-tada/wiki/Implementation)
+- **Releases**
+    - [v-1.0.0-b0](https://github.com/a-mabe/todo-tada/wiki/v-1.0.0-b0)
